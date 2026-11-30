@@ -59,7 +59,7 @@
     "dts-bundle-generator": "^10.0.0",
     "esbuild": "^0.28.2",
     "esbuild-plugin-umd-wrapper": "^3.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "jiti": "^2.7.0",
     "marked": "^18.2.1",
     "semantic-release": "^26.0.1",
