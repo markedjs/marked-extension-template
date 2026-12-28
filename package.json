@@ -55,7 +55,7 @@
     "@semantic-release/github": "^13.0.2",
     "@semantic-release/npm": "^14.0.1",
     "@semantic-release/release-notes-generator": "^14.1.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "dts-bundle-generator": "^10.0.0",
     "esbuild": "^0.28.2",
     "esbuild-plugin-umd-wrapper": "^3.0.0",
